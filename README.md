@@ -8,28 +8,36 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="middle">
+    <td width="380" align="center" valign="middle">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />&nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" />&nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />&nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="Visual Studio Code" />&nbsp;&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma" />
     </td>
-    <td width="50%" align="center" valign="middle">
+    <td width="360" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/orri58/orri58/languages-output/languages.svg" width="320" alt="Most used languages in my public GitHub repositories" />
     </td>
   </tr>
 </table>
 
+<sub>Language statistics reflect the code in my public repositories.</sub>
+
 ## About me
 
-> 💡 IT background and three years of professional sales experience.  
-> 📚 Currently learning HTML, CSS and responsive web design.  
-> 🧑‍💻 Next on my roadmap: JavaScript and application development.  
-> 🛠️ I enjoy building practical web applications and self-hosted tools.  
-> 🤖 Interested in AI-assisted development and new technologies.  
-> 🎯 My goal: develop clean, reliable and useful software.  
-> ⚡ Fun fact: my ideas often turn into side projects.
+<table>
+  <tr>
+    <td width="740">
+      💡 IT background and three years of professional sales experience.<br>
+      📚 Currently learning HTML, CSS and responsive web design.<br>
+      🧑‍💻 Next on my roadmap: JavaScript and application development.<br>
+      🛠️ I enjoy building practical web applications and self-hosted tools.<br>
+      🤖 Interested in AI-assisted development and new technologies.<br>
+      🎯 My goal: develop clean, reliable and useful software.<br>
+      ⚡ Fun fact: my ideas often turn into side projects.
+    </td>
+  </tr>
+</table>
 
 ## 🎓 Education
 
