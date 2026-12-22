@@ -9,7 +9,6 @@ on:
       - main
     paths:
       - '.github/workflows/languages.yml'
-      - '.github/scripts/activity.py'
 
 permissions: {}
 
@@ -24,15 +23,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          persist-credentials: false
-
-      - name: Draw the last 28 days of contributions
-        run: python3 .github/scripts/activity.py
-        env:
-          GH_TOKEN: ${{ github.token }}
-
       - name: Animate the contribution grid in light and dark mode
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
@@ -48,6 +38,12 @@ jobs:
           options: username=${{ github.repository_owner }}&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=github_dark&bg_color=111827&title_color=5EEAD4&text_color=F8FAFC&hide_border=true
           path: dist/languages.svg
           token: ${{ github.token }}
+
+      - name: Check that all three graphics were generated
+        run: |
+          for file in dist/snake.svg dist/snake-dark.svg dist/languages.svg; do
+            test -s "$file" || exit 1
+          done
 
       - name: Upload profile graphics
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
