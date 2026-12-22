@@ -1,22 +1,36 @@
 <img src="./assets/byorri-banner.png" width="100%" alt="byorri. – Orhan Eren">
 
-## Hi, I’m Orhan
+## Hey, I’m Orhan 👋
 
-I trained as an IT assistant and spent three years in sales. Now I’m retraining as an application developer at **Developer Akademie**.
+Most people call me **Orri**.
 
-I’m learning how to turn Figma designs into responsive websites with HTML and CSS. Next up is JavaScript.
+I trained as an IT assistant, then spent three years in sales. Now I’m back in tech, retraining as an IT specialist in application development at **Developer Akademie**.
 
-## Tools I use
+I like building tools for everyday problems. If I find myself doing the same thing over and over, I start wondering how I could automate it.
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36" alt="HTML5" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36" alt="CSS3" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="36" alt="Visual Studio Code" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="36" alt="Figma" />
-</div>
+## 🎯 Currently learning
+
+- Turning Figma designs into responsive websites with HTML and CSS
+- Choosing between CSS Grid and Flexbox as layouts change across screen sizes
+- Working with Git and GitHub in a team
+
+**Up next** → JavaScript
+
+## 🛠️ Technologies & tools
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css" height="40" alt="HTML5 and CSS3">
+
+**Development tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" height="40" alt="Git, GitHub, Visual Studio Code and Figma">
+
+## 📊 GitHub activity
+
+<img src="https://raw.githubusercontent.com/orri58/orri58/languages-output/activity.svg" width="100%" alt="Daily GitHub contributions over the last 28 days">
 
 <details>
-  <summary>Language statistics</summary>
-  <p><img src="https://raw.githubusercontent.com/orri58/orri58/languages-output/languages.svg" width="320" alt="Most used languages"></p>
+  <summary>Most used languages</summary>
+  <p><img src="https://raw.githubusercontent.com/orri58/orri58/languages-output/languages.svg" width="320" alt="Language breakdown across my public repositories"></p>
 </details>
