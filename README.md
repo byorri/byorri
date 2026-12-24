@@ -46,5 +46,5 @@ I'm currently building my programming skills and looking for an internship in so
 
 ## Connect with me
 
-- [Portfolio – orhaneren.de](https://orhaneren.de/)
+- [Portfolio – byorri.dev](https://byorri.dev/)
 - [LinkedIn – Orhan Eren](https://www.linkedin.com/in/orhan-eren-19217043a/)
