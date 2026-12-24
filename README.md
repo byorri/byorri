@@ -1,11 +1,15 @@
 <img src="./assets/byorri-banner.png" width="100%" alt="byorri. – Orhan Eren">
-<img src="./assets/typing.svg" width="100%" alt="Software developer in training · Turning designs into websites · Exploring AI and automation">
+<img src="./assets/typing.svg" width="100%" alt="Trained IT Assistant · Passionate about technology · Experience in technical sales · From idea to solution">
 
-## Hey, I’m Orhan 👋
+## Hey, I'm Orhan! 👋
 
-Most people call me **Orri**. I trained as an IT assistant, spent three years in sales and decided to get back into tech. I’m now retraining in application development at **Developer Akademie**.
+Most people call me **Orri** — that's where the name byorri. comes from.
 
-I like building tools for everyday problems. When I catch myself repeating the same task, I start thinking about how to automate it and whether AI could help. Away from the editor, I’m usually tinkering with my home server or my 3D printer.
+I'm a trained IT assistant with almost three years of experience in technical sales, currently retraining as a software developer at **Developer Akademie**.
+
+I'm passionate about technology, exploring new ideas and finding practical solutions to everyday problems. My interests include web development, AI, automation, self-hosting and DIY projects.
+
+I'm currently building my programming skills and looking for an internship in software development.
 
 ## 🌱 My learning journey
 
@@ -39,3 +43,8 @@ I like building tools for everyday problems. When I catch myself repeating the s
   <summary>Most used languages</summary>
   <p><img src="https://raw.githubusercontent.com/orri58/orri58/languages-output/languages.svg" width="320" alt="Language breakdown across my public repositories"></p>
 </details>
+
+## Connect with me
+
+- [Portfolio – orhaneren.de](https://orhaneren.de/)
+- [LinkedIn – Orhan Eren](https://www.linkedin.com/in/orhan-eren-19217043a/)
