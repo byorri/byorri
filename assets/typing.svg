@@ -1,43 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="74" viewBox="0 0 800 74" role="img" aria-labelledby="headline">
-  <title id="headline">Software developer in training · Turning designs into websites · Exploring AI and automation</title>
+  <title id="headline">Trained IT Assistant · Passionate about technology · Experience in technical sales · From idea to solution</title>
   <style>
     svg { fill: #0f766e }
     @media (prefers-color-scheme: dark) { svg { fill: #5eead4 } }
     text { font: bold 32px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace }
-    .mask { transform: scaleX(0); animation: type 15s infinite }
-    .cursor { opacity: 0; animation: move 15s infinite }
+    .mask { transform: scaleX(0); animation: type 20s infinite }
+    .cursor { opacity: 0; animation: move 20s infinite }
     .cursor rect { animation: blink .85s step-end infinite }
     @keyframes blink { 50% { opacity: 0 } }
     @keyframes type {
-      0%, 33%, 100% { transform: scaleX(0) }
-      12%, 28% { transform: scaleX(1) }
+      0%, 25%, 100% { transform: scaleX(0) }
+      9%, 21% { transform: scaleX(1) }
     }
     @keyframes move {
-      0%, 33%, 100% { transform: translateX(0); opacity: 0 }
-      .1%, 32.9% { opacity: 1 }
-      12%, 28% { transform: translateX(var(--end)) }
+      0%, 25%, 100% { transform: translateX(0); opacity: 0 }
+      .1%, 24.9% { opacity: 1 }
+      9%, 21% { transform: translateX(var(--end)) }
     }
-    .line0 { animation-delay: 0s; animation-timing-function: steps(30, end); --end: 570px }
-    .line1 { animation-delay: 5s; animation-timing-function: steps(29, end); --end: 551px }
-    .line2 { animation-delay: 10s; animation-timing-function: steps(27, end); --end: 513px }
+    .line0 { animation-delay: 0s; animation-timing-function: steps(20, end); --end: 380px }
+    .line1 { animation-delay: 5s; animation-timing-function: steps(27, end); --end: 513px }
+    .line2 { animation-delay: 10s; animation-timing-function: steps(29, end); --end: 551px }
+    .line3 { animation-delay: 15s; animation-timing-function: steps(21, end); --end: 399px }
     @media (prefers-reduced-motion: reduce) {
       .mask, .cursor, .cursor rect { animation: none }
       .mask.line0 { transform: scaleX(1) }
     }
   </style>
-  <g transform="translate(115 0)">
-    <clipPath id="window0"><rect class="mask line0" width="570" height="74"/></clipPath>
-    <text y="47" textLength="570" lengthAdjust="spacingAndGlyphs" clip-path="url(#window0)">Software developer in training</text>
+  <g transform="translate(210 0)">
+    <clipPath id="window0"><rect class="mask line0" width="380" height="74"/></clipPath>
+    <text y="47" textLength="380" lengthAdjust="spacingAndGlyphs" clip-path="url(#window0)">Trained IT Assistant</text>
     <g class="cursor line0"><rect x="2" y="20" width="3" height="34"/></g>
   </g>
-  <g transform="translate(124.5 0)">
-    <clipPath id="window1"><rect class="mask line1" width="551" height="74"/></clipPath>
-    <text y="47" textLength="551" lengthAdjust="spacingAndGlyphs" clip-path="url(#window1)">Turning designs into websites</text>
+  <g transform="translate(143.5 0)">
+    <clipPath id="window1"><rect class="mask line1" width="513" height="74"/></clipPath>
+    <text y="47" textLength="513" lengthAdjust="spacingAndGlyphs" clip-path="url(#window1)">Passionate about technology</text>
     <g class="cursor line1"><rect x="2" y="20" width="3" height="34"/></g>
   </g>
-  <g transform="translate(143.5 0)">
-    <clipPath id="window2"><rect class="mask line2" width="513" height="74"/></clipPath>
-    <text y="47" textLength="513" lengthAdjust="spacingAndGlyphs" clip-path="url(#window2)">Exploring AI and automation</text>
+  <g transform="translate(124.5 0)">
+    <clipPath id="window2"><rect class="mask line2" width="551" height="74"/></clipPath>
+    <text y="47" textLength="551" lengthAdjust="spacingAndGlyphs" clip-path="url(#window2)">Experience in technical sales</text>
     <g class="cursor line2"><rect x="2" y="20" width="3" height="34"/></g>
+  </g>
+  <g transform="translate(200.5 0)">
+    <clipPath id="window3"><rect class="mask line3" width="399" height="74"/></clipPath>
+    <text y="47" textLength="399" lengthAdjust="spacingAndGlyphs" clip-path="url(#window3)">From idea to solution</text>
+    <g class="cursor line3"><rect x="2" y="20" width="3" height="34"/></g>
   </g>
 </svg>
