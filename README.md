@@ -42,3 +42,4 @@ I'm currently building my programming skills and looking for an internship in so
 
 - [Portfolio – byorri.dev](https://byorri.dev/)
 - [LinkedIn – Orhan Eren](https://www.linkedin.com/in/orhan-eren-19217043a/)
+- [Email – hi@byorri.dev](mailto:hi@byorri.dev)
