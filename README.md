@@ -35,7 +35,7 @@ I'm currently building my programming skills and looking for an internship in so
 
 <details>
   <summary>Most used languages</summary>
-  <p><img src="https://raw.githubusercontent.com/orri58/orri58/languages-output/languages.svg" width="320" alt="Language breakdown across my public repositories"></p>
+  <p><img src="https://raw.githubusercontent.com/byorri/byorri/languages-output/languages.svg" width="320" alt="Language breakdown across my public repositories"></p>
 </details>
 
 ## Connect with me
