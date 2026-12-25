@@ -33,12 +33,6 @@ I'm currently building my programming skills and looking for an internship in so
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" height="40" alt="Git, GitHub, Visual Studio Code and Figma">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orri58/orri58/languages-output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orri58/orri58/languages-output/snake.svg">
-  <img src="https://raw.githubusercontent.com/orri58/orri58/languages-output/snake.svg" width="100%" alt="A mint-green snake moving through my GitHub contribution calendar">
-</picture>
-
 <details>
   <summary>Most used languages</summary>
   <p><img src="https://raw.githubusercontent.com/orri58/orri58/languages-output/languages.svg" width="320" alt="Language breakdown across my public repositories"></p>
