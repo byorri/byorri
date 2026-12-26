@@ -40,6 +40,8 @@ I'm currently building my programming skills and looking for an internship in so
 
 ## Connect with me
 
-- [Portfolio – byorri.dev](https://byorri.dev/)
-- [LinkedIn – Orhan Eren](https://www.linkedin.com/in/orhan-eren-dev)
-- [Email – hi@byorri.dev](mailto:hi@byorri.dev)
+<p align="center">
+  <a href="https://orhaneren.de/"><img src="./assets/contact-portfolio.svg" width="112" height="36" alt="Portfolio – Orhan Eren"></a>
+  <a href="https://www.linkedin.com/in/orhan-eren-dev/"><img src="./assets/contact-linkedin.svg" width="112" height="36" alt="LinkedIn – Orhan Eren"></a>
+  <a href="mailto:hi@byorri.dev"><img src="./assets/contact-email.svg" width="112" height="36" alt="Email – hi@byorri.dev"></a>
+</p>
